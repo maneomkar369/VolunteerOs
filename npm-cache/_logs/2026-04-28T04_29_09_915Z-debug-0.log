@@ -1,0 +1,13 @@
+0 verbose cli /usr/local/bin/node /Users/vishal/.npm-global/bin/npm
+1 info using npm@11.13.0
+2 info using node@v24.13.0
+3 silly config load:file:/Users/vishal/.npm-global/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/vishal/Desktop/GSC-26/VolunteerOs/volunteer-os/.npmrc
+5 silly config load:file:/Users/vishal/.npmrc
+6 silly config load:file:/Users/vishal/.npm-global/etc/npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev"
+9 verbose logfile logs-max:10 dir:/Users/vishal/Desktop/GSC-26/VolunteerOs/volunteer-os/npm-cache/_logs/2026-04-28T04_29_09_915Z-
+10 verbose logfile /Users/vishal/Desktop/GSC-26/VolunteerOs/volunteer-os/npm-cache/_logs/2026-04-28T04_29_09_915Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files

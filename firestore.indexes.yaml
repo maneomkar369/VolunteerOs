@@ -1,0 +1,65 @@
+/**
+ * Firestore Indexes Configuration
+ * Upload to Firebase Console under Firestore -> Indexes
+ */
+
+collectionGroup: applications
+fields:
+  - field: campaignId
+    order: ASCENDING
+  - field: appliedAt
+    order: DESCENDING
+
+---
+
+collectionGroup: applications
+fields:
+  - field: volunteerId
+    order: ASCENDING
+  - field: appliedAt
+    order: DESCENDING
+
+---
+
+collectionGroup: campaigns
+fields:
+  - field: ngoId
+    order: ASCENDING
+  - field: createdAt
+    order: DESCENDING
+
+---
+
+collectionGroup: campaigns
+fields:
+  - field: status
+    order: ASCENDING
+  - field: startDate
+    order: ASCENDING
+
+---
+
+collectionGroup: campaigns
+fields:
+  - field: location.district
+    order: ASCENDING
+  - field: status
+    order: ASCENDING
+
+---
+
+collectionGroup: communications
+fields:
+  - field: senderID
+    order: ASCENDING
+  - field: timestamp
+    order: DESCENDING
+
+---
+
+collectionGroup: users
+fields:
+  - field: role
+    order: ASCENDING
+  - field: createdAt
+    order: DESCENDING
